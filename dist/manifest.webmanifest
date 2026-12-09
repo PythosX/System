@@ -1,0 +1,18 @@
+{
+  "name": "SYSTEM — AI Productivity & Study Control Center",
+  "short_name": "SYSTEM",
+  "description": "Cinematic personal productivity and intelligent exam preparation system.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090914",
+  "theme_color": "#9B72FF",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/assets/images/system-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
