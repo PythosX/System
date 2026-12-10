@@ -1,6 +1,7 @@
 # SYSTEM — Cinematic AI Productivity & Exam Management System
 
 A production-oriented, manhwa-inspired personal productivity and adaptive study management web application built with React 19, TypeScript, Tailwind CSS 4, Motion, GSAP, Supabase, and Vercel Serverless Functions.
+<br>
 vercel need premium to deploy 
 domain moving to netlify
 
