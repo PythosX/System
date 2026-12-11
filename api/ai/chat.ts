@@ -1,7 +1,7 @@
 import type { VercelRequest, VercelResponse } from '../_lib/types.js';
 import { z } from 'zod';
-import { getAuthenticatedUser, checkRateLimit } from '../_lib/supabaseAdmin.js';
-import { getAIProvider } from '../_lib/aiProvider.js';
+import { getAuthenticatedUser, checkRateLimit } from '../_lib/supabaseAdmin.ts';
+import { getAIProvider } from '../_lib/aiProvider.ts';
 
 const ChatBodySchema = z.object({
   message: z.string().min(1).max(2000),
