@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from '../_lib/types.js';
-import { getAuthenticatedUser, getSupabaseAdmin } from '../_lib/supabaseAdmin.js';
+import { getAuthenticatedUser, getSupabaseAdmin } from '../_lib/supabaseAdmin.ts';
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (req.method !== 'POST') {
