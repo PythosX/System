@@ -1,0 +1,41 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Preserve the existing frontend API URLs so no frontend fetch calls need to change.
+[[redirects]]
+  from = "/api/ai/chat"
+  to = "/.netlify/functions/ai-chat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/ai/execute"
+  to = "/.netlify/functions/ai-execute"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/account/delete"
+  to = "/.netlify/functions/account-delete"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/reminders/process"
+  to = "/.netlify/functions/reminders-process"
+  status = 200
+  force = true
+
+# SPA fallback must remain after API redirects.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
