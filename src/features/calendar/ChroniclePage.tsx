@@ -231,7 +231,7 @@ export function ChroniclePage() {
               </ul>
             )}
             <p className="text-[11px] text-[#716B86]">
-              Background Web Push delivery runs via <code className="text-[#35D9F5]">/api/reminders/process</code> when VAPID keys &amp; Vercel Cron are configured.
+              Background Web Push delivery runs via <code className="text-[#35D9F5]">/api/reminders/process</code> when VAPID keys &amp; Netlify Scheduled Functions are configured.
             </p>
           </div>
         </section>
