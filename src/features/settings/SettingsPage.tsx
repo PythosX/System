@@ -232,7 +232,7 @@ export function SettingsPage() {
           <Bell className="h-4 w-4" /> WEB PUSH NOTIFICATIONS
         </h2>
         <p className="text-xs text-[#A5A0B8] leading-relaxed">
-          Background reminders require browser permission, a registered service worker, and server-side VAPID keys. On Vercel Hobby plans, cron schedules have frequency limits; check README for details.
+          Background reminders require browser permission, a registered service worker, server-side VAPID keys, and the Netlify Scheduled Function enabled by deployment. Scheduled delivery runs every five minutes (UTC); see README for setup details.
         </p>
         <Button type="button" variant="outline" onClick={() => void handleEnablePush()}>
           Enable Browser Push Notifications
