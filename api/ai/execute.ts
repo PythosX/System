@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from '../_lib/types.js';
 import { z } from 'zod';
-import { getAuthenticatedUser, getSupabaseAdmin } from '../_lib/supabaseAdmin.js';
+import { getAuthenticatedUser, getSupabaseAdmin } from '../_lib/supabaseAdmin.ts';
 
 const ExecuteBodySchema = z.object({
   type: z.enum([
